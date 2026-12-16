@@ -30,3 +30,11 @@ JuliaLocalPreferences.toml
 
 # Conda environment and metadata created in the project directory by the CondaPkg package
 .CondaPkg/
+
+# OS / editor / Python clutter
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+
+# Routing caches written by build_demand_samples.py
+data/.samples_routing_cache.json*
