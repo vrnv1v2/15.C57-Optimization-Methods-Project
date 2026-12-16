@@ -45,4 +45,4 @@ Inputs are in `data/` and outputs in `results/`. Run everything from the reposit
 - NYC street map: [fillerwriter/nyc-streets](https://github.com/fillerwriter/nyc-streets).
 - Routing: [Valhalla](https://valhalla.github.io/valhalla/) via FOSSGIS. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
-**Authors:** Lia Mikhelashvili and Varun. [MIT License](LICENSE).
+**Authors:** Lika Mikhelashvili, Varun Ram Narayanan, and Niharika Lal. [MIT License](LICENSE).
